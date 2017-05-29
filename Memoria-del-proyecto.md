@@ -51,10 +51,10 @@ Dividi el proyecto en 4 sprints (sprint/semana)
 
 <p>Aqui me dedique a investigar como hacer la parte de registro y login con laravel, seguidamente, me puse a hacer la barra superior para que menus iba a tener y hice para hacer posts en la pagina y poder comentarlos en una vista diferente de la pagina principal</p>
 
-</h4> Tercer sprint </h4>
+<h4> Tercer sprint </h4>
 
 En este sprint, me puse un poco mas las pilas y acabe de hacer lo de los posts con imagenes si deseas pero en vez de una vista en la pagina principal situado al medio de la web, un perfil en el cual puedes cambiar tu nombre y colocar una foto de perfil y en la pagina principal se veria tu foto de perfil en la barra superior y en la parte izquierda de la web con tu nombre y username </h4>
 
-<h4 Cuarto sprint </h4>
+<h4> Cuarto sprint </h4>
 
 Aqui me puse hacer el chat en el cual me retrase muchisimo en hacerlo y me acabe comiendo casi toda la semana para el chat y arreglos con los posts, para botones de confirmacion y que otros usuarios no pudieran entrar a editar o eliminar los posts de los demas, tambien me puse a poner en la parte derecha de la web los usuarios que estaban registrados en la web para darle follow pero no puedes darle unfollow ni siquiera el boton cambia debido a la falta de tiempo
