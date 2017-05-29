@@ -16,10 +16,11 @@
 <li> Soporte administrativo en la parte de contacto </li>
 
 <h2> BackEnd </h2>
-<ul> BBDD <ul>
+<ul> BBDD
 <li> Pensar como se organizara los datos </li>
 <li> Crear la estructura </li>
 </ul>
+
 <h2> Extras </h2>
 <li> Hacer videollamadas </li>
 
