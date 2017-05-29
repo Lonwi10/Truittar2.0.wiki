@@ -1,5 +1,5 @@
 <h2> Como poner Truittar a funcionar </h2>
-Instalariamos lo que viene siendo todo lo necesario para que funcione
+<p>Instalariamos lo que viene siendo todo lo necesario para que funcione
 sudo apt-get install composer git php7.0 php7.0-mbstring
 git clone https://github.com/Lonwi10/Truittar2.0
 cd Truittar2.0
@@ -11,4 +11,4 @@ Bajamos hasta abajo que salga la parte de mailtrap y colocaremos lo siguiente: M
 Migrar la base de datos y poner en marcha:
 php artisan migrate 
 php artisan serve
-y asi tendriamos el truittar en funcionamiento local o en una red
+y asi tendriamos el truittar en funcionamiento local o en una red</p>
