@@ -1,4 +1,4 @@
-<h2> Truittar <h2>
+<h2> Truittar </h2>
  El proyecto se hara con Laravel y PHP
 
 <h2> Especificaciones tecnicas </h2>
