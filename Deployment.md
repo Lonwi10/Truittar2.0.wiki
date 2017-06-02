@@ -17,3 +17,15 @@
 <p>php artisan migrate </p>
 <img src="https://fotos.subefotos.com/d8ee7537bc1c9435e95e2731288a7301o.png">
 <p>y asi tendriamos el truittar en funcionamiento local</p>
+<h3> Poner en produccion nuestro servidor </h3>
+<p>Primero iriamos a la carpeta de sites-available situado en apache2 y copiariamos el archivo por defecto a otro por ejemplo que se llame com.conf </p>
+<img src="https://fotos.subefotos.com/745ca5d97894608dc697186714850b74o.png">
+<p> Despues entrariamos en el archivo com.conf y escribiriamos lo siguiente </p>
+<img src="https://fotos.subefotos.com/47ca3ee4df5cc559ba357149144e0b94o.png">
+<p> Al acabar de modificar el archivo escribiriamos en la consola "sudo a2ensite com" para aplicar los cambios </p> 
+<p> Seguidamente creariamos un directorio en www que se llame com y moveriamos el proyecto alli </p>
+<img src="https://fotos.subefotos.com/67c1dfac93d86e93852015eb52134373o.png">
+<p> Y finalmente lo unico que tendriamos que hacer ya, es cambiar los permisos como en la siguiente imagen </p>
+<img src="https://fotos.subefotos.com/1cae1deb9f96a62ca96a3e2cb93008c6o.png">
+<p> Reiniciarmos el apache (sudo service apache2 restart) y ya tendriamos el proyecto en produccion </p>
+
