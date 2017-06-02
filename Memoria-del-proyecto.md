@@ -50,6 +50,8 @@ Dividi el proyecto en 4 sprints (sprint/semana)
 
 </p>Basicamente en este sprint me dedique a pensar como hacerlo todo, y empece hacer el diseño de la pagina web o una plantilla base mas bien </p>
 
+<img src="https://fotos.subefotos.com/78e92dee907cc5498dd6fbc59c9581d1o.png">
+
 <h4> Segundo sprint </h4>
 
 <p>Aqui me dedique a investigar como hacer la parte de registro y login con laravel, seguidamente, me puse a hacer la barra superior para que menus iba a tener y hice para hacer posts en la pagina y poder comentarlos en una vista diferente de la pagina principal</p>
