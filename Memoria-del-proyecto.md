@@ -40,9 +40,10 @@ Queria ponerme en la piel de lo que seria el creador de una red social, no de un
 <p> Ver <a href="https://github.com/Lonwi10/Truittar2.0/wiki/Backlog">Backlog</a> del proyecto</p>
 
 <h3> Diagrama de tablas de la base de datos </h3>
-[img]http://i.imgur.com/0uULbIx.png[/img]
-<h3> Sprints </h3>
+[[http://imgur.com/a/iIDBp|alt=diagrama]]
 
+
+<h3> Sprints </h3>
 Dividi el proyecto en 4 sprints (sprint/semana)
 
 <h4> Primer sprint </h4>
