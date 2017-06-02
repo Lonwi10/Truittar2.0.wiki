@@ -40,7 +40,7 @@ Queria ponerme en la piel de lo que seria el creador de una red social, no de un
 <p> Ver <a href="https://github.com/Lonwi10/Truittar2.0/wiki/Backlog">Backlog</a> del proyecto</p>
 
 <h3> Diagrama de tablas de la base de datos </h3>
-[[http://imgur.com/a/iIDBp|alt=diagrama]]
+![diagrama](http://imgur.com/a/iIDBp)
 
 
 <h3> Sprints </h3>
